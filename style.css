@@ -1,0 +1,551 @@
+:root {
+    --green: #057703;
+    --green-dark: #0b570a;
+    --orange: #ff5a00;
+    --orange-light: #fc6507f6;
+    --cream: #fffaf4;
+    --ink: #161616;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: hidden;
+    background:
+        radial-gradient(circle at 8% 18%, rgba(252, 101, 7, 0.08), transparent 18rem),
+        linear-gradient(180deg, var(--white) 0%, var(--cream) 100%);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header {
+    position: fixed;
+    z-index: 120;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 76px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 10px clamp(20px, 5vw, 72px);
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid rgba(5, 119, 3, 0.12);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    backdrop-filter: blur(12px);
+}
+
+.divlogo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.imglogo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.titrelogo {
+    color: var(--green);
+    font-size: clamp(22px, 2vw, 30px);
+    line-height: 1;
+}
+
+.span_titre_logo {
+    color: var(--orange);
+}
+
+.divlinks {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 3vw, 42px);
+}
+
+.divlinks a {
+    position: relative;
+    color: var(--green-dark);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    transition: color 180ms ease;
+}
+
+.divlinks a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -8px;
+    height: 3px;
+    border-radius: 999px;
+    background: var(--orange);
+    transition: right 180ms ease;
+}
+
+.divlinks a:hover,
+.divlinks a:focus-visible {
+    color: var(--orange);
+}
+
+.divlinks a:hover::after,
+.divlinks a:focus-visible::after {
+    right: 0;
+}
+
+.btn1 {
+    justify-self: end;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 18px;
+    border: 2px solid var(--orange);
+    border-radius: 999px;
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 800;
+    transition: 180ms ease;
+}
+
+.btn1:hover,
+.btn1:focus-visible {
+    background: var(--orange);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.menu-btn {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--green);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.menu-overlay {
+    display: none;
+}
+
+main {
+    margin-top: 76px;
+}
+
+.div_accueil {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: minmax(300px, 0.85fr) minmax(420px, 1.15fr);
+    align-items: center;
+    gap: clamp(20px, 6vw, 80px);
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 72px 0;
+}
+
+.hero-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.img1 {
+    width: min(420px, 100%);
+    max-height: 440px;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.13));
+}
+
+.A_propos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.A_propos h2 {
+    max-width: 720px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(32px, 4.4vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.A_propos .ha {
+    color: var(--ink);
+}
+
+.A_propos .hb {
+    color: var(--green);
+}
+
+.A_propos .hc {
+    color: var(--orange);
+}
+
+.btn2,
+.btn3 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 22px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    transition: 180ms ease;
+}
+
+.btn2 {
+    background: var(--green);
+    color: var(--white);
+    box-shadow: 0 12px 25px rgba(5, 119, 3, 0.18);
+}
+
+.btn2:hover,
+.btn2:focus-visible {
+    background: var(--orange);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 28px rgba(255, 90, 0, 0.2);
+}
+
+.div_presentation {
+    scroll-margin-top: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    margin: 0;
+    padding: 82px 24px;
+    background:
+        linear-gradient(135deg, rgba(5, 119, 3, 0.96), rgba(11, 87, 10, 0.99)),
+        var(--green);
+}
+
+.div_presentation video {
+    width: min(760px, 100%);
+    max-height: 520px;
+    border: 6px solid rgba(255, 255, 255, 0.92);
+    border-radius: 18px;
+    background: #000;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.btn3 {
+    background: var(--ink);
+    color: var(--white);
+}
+
+.btn3:hover,
+.btn3:focus-visible {
+    background: var(--orange);
+    transform: translateY(-3px);
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 40px;
+    padding: 48px clamp(24px, 7vw, 90px);
+    background: #111;
+    color: var(--white);
+}
+
+.A_propo {
+    max-width: 620px;
+}
+
+.but {
+    display: inline-block;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    background: var(--orange);
+    padding: 9px 14px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.p1 {
+    color: rgba(255, 255, 255, 0.88);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(17px, 2vw, 21px);
+    line-height: 1.7;
+}
+
+.es {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 18px;
+    text-align: right;
+}
+
+.titlefoot1,
+.titlefoot2 {
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(18px, 2vw, 25px);
+    line-height: 1.35;
+}
+
+.titlefoot1 span,
+.titlefoot2 span {
+    color: var(--orange-light);
+}
+
+.rh {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.rh:hover,
+.rh:focus-visible {
+    color: var(--orange-light);
+}
+
+@media (max-width: 850px) {
+    .site-header {
+        grid-template-columns: auto 1fr auto;
+        height: 68px;
+        padding: 8px 16px;
+    }
+
+    main {
+        margin-top: 68px;
+    }
+
+    .menu-btn {
+        position: relative;
+        z-index: 120;
+        width: 42px;
+        height: 42px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        justify-self: start;
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .menu-btn span {
+        width: 24px;
+        height: 3px;
+        display: block;
+        border-radius: 999px;
+        background: var(--green);
+        transition: transform 220ms ease, opacity 180ms ease, background 180ms ease;
+    }
+
+    .menu-btn.active {
+        color: var(--white);
+    }
+
+    .menu-btn.active span {
+        background: var(--orange);
+    }
+
+    .menu-btn.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-btn.active span:nth-child(2) {
+        opacity: 0;
+        transform: translateX(-8px);
+    }
+
+    .menu-btn.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .divlogo {
+        justify-self: center;
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .imglogo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .titrelogo {
+        font-size: 21px;
+    }
+
+    .btn1 {
+        grid-column: 3;
+        grid-row: 1;
+        min-height: 38px;
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .divlinks {
+        display: none;
+    }
+
+    .divlinks.active {
+        position: absolute;
+        z-index: 110;
+        top: 68px;
+        left: 0;
+        right: 0;
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 8px 16px 14px;
+        background: var(--white);
+        box-shadow: 0 16px 24px rgba(0, 0, 0, 0.12);
+        animation: menuDrop 180ms ease-out both;
+    }
+
+    .divlinks.active a {
+        padding: 16px 12px;
+        border-bottom: 1px solid rgba(5, 119, 3, 0.10);
+        font-size: 18px;
+    }
+
+    .divlinks.active a::after {
+        display: none;
+    }
+
+    @keyframes menuDrop {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .div_accueil {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 38px;
+        width: min(620px, calc(100% - 32px));
+        padding: 42px 0 58px;
+        text-align: center;
+    }
+
+    .hero-product {
+        order: 2;
+    }
+
+    .A_propos {
+        order: 1;
+        align-items: center;
+    }
+
+    .A_propos h2 {
+        font-size: clamp(29px, 9vw, 48px);
+        line-height: 1.12;
+        letter-spacing: -1px;
+    }
+
+    .img1 {
+        max-height: 340px;
+    }
+
+    .div_presentation {
+        scroll-margin-top: 68px;
+        padding: 52px 16px;
+    }
+
+    .div_presentation video {
+        max-height: none;
+        border-width: 4px;
+        border-radius: 12px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 42px 24px;
+        text-align: center;
+    }
+
+    .A_propo {
+        margin: 0 auto;
+    }
+
+    .es {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .divlogo {
+        gap: 4px;
+    }
+
+    .imglogo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .titrelogo {
+        font-size: 18px;
+    }
+
+    .btn1 {
+        max-width: 82px;
+        text-align: center;
+        line-height: 1.05;
+    }
+
+    .A_propos h2 {
+        font-size: 29px;
+    }
+
+    .btn2 {
+        width: 100%;
+        max-width: 360px;
+        font-size: 15px;
+    }
+
+    .btn3 {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .titlefoot1,
+    .titlefoot2 {
+        font-size: 17px;
+    }
+}

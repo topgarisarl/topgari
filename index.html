@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="image/favicon.png" type="image/png">
+    <title>TOP GARI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="divlogo">
+            <img src="image/logo.png" alt="logo" class="imglogo">
+            <h1 class="titrelogo">Top<span class="span_titre_logo">Gari</span></h1>
+        </div>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="divlinks" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="divlinks" id="divlinks">
+            <a href="#div_acceuil">Accueil</a>
+            <a href="#a-propos">À Propos</a>
+            <a href="#v_d_p">Présentation</a>
+        </nav>
+
+        <a href="#footer" class="btn1">Nous contacter</a>
+    </header>
+
+
+    <main id="div_acceuil">
+        <section class="div_accueil" aria-labelledby="hero-title">
+            <div class="hero-product">
+                <img src="image/img1.png" alt="Amuse-gueule Top Gari" class="img1">
+                <a href="#v_d_p" class="btn2">Regarder la vidéo de présentation</a>
+            </div>
+
+            <div class="A_propos" id="a-propos">
+                <h2 id="hero-title" class="ha">Un amuse-gueule<br> qui se mange en tout temps</h2>
+                <h2 class="hb">qui vous rend plus fort.</h2>
+                <h2 class="hc">qui vous fait découvrir la saveur africaine.</h2>
+            </div>
+        </section>
+
+        <section class="div_presentation" id="v_d_p" aria-label="Présentation vidéo">
+            <video src="video/Pub Vidéo Top Gari 1080p (1).mp4" controls preload="metadata"></video>
+            <a href="#v_d_p" class="btn3">La vidéo de présentation ↑</a>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="A_propo">
+            <span class="but">NOTE DU CRÉATEUR</span>
+            <p class="p1">TOP GARI est une entreprise créée dans le but de<br>
+            permettre à tout le monde de pouvoir se régaler en tout temps.</p>
+        </div>
+
+        <div class="es">
+            <h2 class="titlefoot1">Contactez-nous au<br><span>01 68 50 62 41</span></h2>
+            <h2 class="titlefoot2">Écrivez-nous sur<br><span>topgari@gmail.com</span></h2>
+            <a href="#div_acceuil" class="rh">Retour en haut ↑</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
